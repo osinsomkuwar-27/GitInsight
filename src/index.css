@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --beige:        #F4EFE8;
+    --beige-dark:   #E8E1D8;
+    --beige-darker: #DDD5C8;
+    --beige-border: #D6CEC3;
+    --ink:          #1A1A1A;
+    --ink2:         #2E2E2E;
+    --ink3:         #555555;
+    --ink4:         #888888;
+    --red:          #E24A3B;
+    --red-dark:     #C73E30;
+    --red-light:    #FDECEA;
+    --red-border:   #F5C4BE;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background: #F4EFE8;
+  }
+
+  body {
+    background: #F4EFE8;
+    color: #1A1A1A;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* Grain texture overlay */
+    position: relative;
+  }
+
+  /* Grain/noise texture on body */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 1;
+  }
+
+  * { box-sizing: border-box; }
+  a { text-decoration: none; color: inherit; }
+
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: #E8E1D8; }
+  ::-webkit-scrollbar-thumb { background: #D6CEC3; border-radius: 2px; }
+  ::selection { background: #F5C4BE; color: #C73E30; }
+}
+
+@layer utilities {
+  /* Card styles */
+  .card-light {
+    background: #F4EFE8;
+    border: 1px solid #D6CEC3;
+    border-radius: 16px;
+    box-shadow: 0 1px 4px rgba(26,26,26,0.06), 0 4px 16px rgba(26,26,26,0.04);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+  }
+  .card-light:hover {
+    box-shadow: 0 4px 12px rgba(26,26,26,0.1), 0 8px 32px rgba(26,26,26,0.06);
+    transform: translateY(-1px);
+  }
+
+  .card-dark {
+    background: #2E2E2E;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2), 0 8px 24px rgba(0,0,0,0.12);
+  }
+
+  /* Button base */
+  .btn-primary {
+    background: #E24A3B;
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 12px 24px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn-primary:hover {
+    background: #C73E30;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(226,74,59,0.3);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: #1A1A1A;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 11px 24px;
+    border-radius: 10px;
+    border: 1.5px solid #1A1A1A;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn-secondary:hover {
+    background: #1A1A1A;
+    color: white;
+    transform: translateY(-1px);
+  }
+
+  /* Section label */
+  .section-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #888888;
+  }
+
+  /* Underline link animation */
+  .link-underline {
+    position: relative;
+  }
+  .link-underline::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: #1A1A1A;
+    transition: width 0.25s ease;
+  }
+  .link-underline:hover::after { width: 100%; }
+
+  /* Shimmer skeleton */
+  .shimmer {
+    background: linear-gradient(90deg, #E8E1D8 0%, #DDD5C8 50%, #E8E1D8 100%);
+    background-size: 200% 100%;
+    animation: shimmer 1.8s infinite;
+  }
+  @keyframes shimmer {
+    0%   { background-position: -200% 0; }
+    100% { background-position:  200% 0; }
+  }
+
+  /* Dot grid */
+  .dot-grid {
+    background-image: radial-gradient(circle, rgba(26,26,26,0.08) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
+
+@theme inline {
+  --animate-aurora: aurora 60s linear infinite;
+  @keyframes aurora {
+    from {
+      background-position: 50% 50%, 50% 50%;
+    }
+    to {
+      background-position: 350% 50%, 350% 50%;
+    }
+  }
+}
