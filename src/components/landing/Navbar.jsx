@@ -32,7 +32,6 @@ export default function Navbar() {
         <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
           <span style={{ color: '#E24A3B', fontSize: 20, fontFamily: '"Playfair Display", serif', fontWeight: 900 }}>◈</span>
           <span style={{ fontFamily: '"Playfair Display", serif', fontWeight: 800, fontSize: 17, color: '#1A1A1A', letterSpacing: '-0.02em' }}>GitInsight</span>
-          <span style={{ fontSize: 9, fontWeight: 700, letterSpacing: '0.1em', color: '#E24A3B', background: '#FDECEA', border: '1px solid #F5C4BE', borderRadius: 4, padding: '2px 6px', fontFamily: 'Inter, sans-serif' }}>AI</span>
         </Link>
 
         {/* Nav links */}

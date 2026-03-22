@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { ArrowRight, Github } from 'lucide-react'
 
-const WORDS = ['portfolio', 'developer', 'engineer', 'profile']
+const WORDS = ['portfolio', 'developer', 'profile']
 
 function RotatingWord() {
   const [i, setI] = useState(0)
@@ -82,15 +82,10 @@ export default function Hero() {
             >
               Analyze a profile <ArrowRight size={15} />
             </button>
-            <a href="https://github.com" target="_blank" rel="noreferrer" className="btn-secondary" style={{ fontSize: 15, padding: '12px 28px' }}>
+            <a href="https://github.com/osinsomkuwar-27/GitInsight" target="_blank" rel="noreferrer" className="btn-secondary" style={{ fontSize: 15, padding: '12px 28px' }}>
               <Github size={15} /> View on GitHub
             </a>
           </motion.div>
-
-          {/* Social proof */}
-          <motion.p variants={fadeUp} style={{ marginTop: 32, fontSize: 12, color: '#AAAAAA', fontFamily: '"DM Mono", monospace', letterSpacing: '0.06em' }}>
-            No account needed · No backend · 100% free
-          </motion.p>
 
         </motion.div>
       </div>

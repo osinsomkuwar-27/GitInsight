@@ -40,12 +40,8 @@ export default function DashboardPage() {
             transition={{ duration: 0.5 }}
             style={{ marginBottom: 48 }}
           >
-            <span style={{ display: 'inline-block', marginBottom: 16, fontFamily: '"DM Mono", monospace', fontSize: 11, fontWeight: 500, letterSpacing: '0.12em', textTransform: 'uppercase', color: '#888888' }}>
-              Developer Intelligence
-            </span>
             <h1 style={{ fontFamily: '"Playfair Display", serif', fontWeight: 900, fontSize: 'clamp(40px, 6vw, 68px)', letterSpacing: '-0.04em', lineHeight: 0.95, color: '#1A1A1A', margin: '0 0 20px' }}>
-              Analyze any<br />
-              GitHub <span style={{ color: '#E24A3B', fontStyle: 'italic' }}>profile.</span>
+              Analyze any GitHub <span style={{ color: '#E24A3B', fontStyle: 'italic' }}>profile.</span>
             </h1>
             <p style={{ fontSize: 16, color: '#555555', fontFamily: 'Inter, sans-serif', fontWeight: 400, maxWidth: 440, lineHeight: 1.6, margin: '0 0 32px' }}>
               Enter a GitHub username to instantly get a developer score, smart insights, and language breakdown.

@@ -4,9 +4,9 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans:    ['Inter', 'sans-serif'],
+        mono: ['"Courier Prime"', '"Courier New"', 'monospace'],
+        sans: ['"Courier Prime"', '"Courier New"', 'monospace'],
         display: ['"Playfair Display"', 'serif'],
-        mono:    ['"DM Mono"', 'monospace'],
       },
       colors: {
         beige: {
@@ -42,17 +42,3 @@ export default {
   },
   plugins: [],
 }
-
-theme: {
-  extend: {
-    animation: {
-      aurora: "aurora 60s linear infinite",
-    },
-    keyframes: {
-      aurora: {
-        from: { backgroundPosition: "50% 50%, 50% 50%" },
-        to:   { backgroundPosition: "350% 50%, 350% 50%" },
-      },
-    },
-  },
-},

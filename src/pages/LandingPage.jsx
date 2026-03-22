@@ -5,11 +5,12 @@ import StatsSection from "@/components/landing/StatsSection";
 import Features from "@/components/landing/Features";
 import HowItWorks from "@/components/landing/HowItWorks";
 import Footer from "@/components/landing/Footer";
-import { AuroraBackground } from "@/components/ui/AuroraBackground";
+import StripedBackground from '@/components/ui/StripedBackground'
 
 export default function LandingPage() {
   return (
     <PageWrapper>
+        <StripedBackground>
         <div style={{ background: "#F4EFE8", minHeight: "100vh" }}>
           <Navbar />
           <Hero />
@@ -18,6 +19,7 @@ export default function LandingPage() {
           <HowItWorks />
           <Footer />
         </div>
+        </StripedBackground>
     </PageWrapper>
   );
 }

@@ -9,7 +9,6 @@ export default function Footer() {
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
           <span style={{ color: '#E24A3B', fontFamily: '"Playfair Display", serif', fontWeight: 900, fontSize: 18 }}>◈</span>
           <span style={{ fontFamily: '"Playfair Display", serif', fontWeight: 800, fontSize: 16, color: '#1A1A1A', letterSpacing: '-0.02em' }}>GitInsight</span>
-          <span style={{ fontSize: 9, fontWeight: 700, color: '#E24A3B', background: '#FDECEA', border: '1px solid #F5C4BE', borderRadius: 4, padding: '2px 5px', fontFamily: 'Inter, sans-serif', letterSpacing: '0.08em' }}>AI</span>
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: 28 }}>
